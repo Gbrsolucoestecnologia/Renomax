@@ -13,9 +13,10 @@
     --navy-deep:#0A2540;
     --navy:#0F3559;
     --navy-light:#175E8C;
-    --teal:#1FA6A3;
-    --teal-light:#5CCFCB;
-    --sun:#F2A93B;
+    --teal:#1E9E5A;
+    --teal-light:#7BE3A6;
+    --sun:#FFC94A;
+    --red:#E23B4F;
     --ink:#0E1E2B;
     --paper:#F5F8FA;
     --paper-2:#EDF2F5;
@@ -66,8 +67,8 @@
     white-space:nowrap;
   }
   .btn:focus-visible{outline:3px solid var(--teal-light);outline-offset:3px;}
-  .btn-primary{background:var(--teal);color:#062B2A;box-shadow:0 14px 30px -12px rgba(31,166,163,0.65);}
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(31,166,163,0.75);}
+  .btn-primary{background:linear-gradient(135deg,#E23B4F,#B5162E);color:#fff;box-shadow:0 14px 30px -12px rgba(226,59,79,0.7);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(226,59,79,0.8);}
   .btn-ghost{background:rgba(255,255,255,0.08);color:var(--white);border:1.5px solid rgba(255,255,255,0.35);}
   .btn-ghost:hover{background:rgba(255,255,255,0.16);transform:translateY(-2px);}
   .btn-dark{background:var(--navy);color:#fff;}
@@ -91,10 +92,10 @@
   /* ---------- Header ---------- */
   header{
     position:sticky;top:env(safe-area-inset-top,0px);z-index:100;
-    background:linear-gradient(100deg,#0A374E 0%, #123F62 55%, #175E8C 100%);
+    background:linear-gradient(100deg,#06192C 0%, #0B2E24 60%, #0F4D3A 100%);
     box-shadow:0 1px 0 rgba(255,255,255,0.06) inset, 0 12px 30px -18px rgba(0,0,0,0.5);
   }
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px;max-width:1180px;margin:0 auto;}
+  .nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px;max-width:1180px;margin:0 auto;}
   .brand{display:flex;align-items:center;height:38px;flex-shrink:0;}
   .brand img{height:100%;width:auto;}
   .nav-links{display:flex;align-items:center;gap:20px;flex-shrink:0;}
@@ -121,7 +122,7 @@
 
   /* ---------- Hero ---------- */
   .hero{
-    background:radial-gradient(1100px 620px at 82% -10%, rgba(31,166,163,0.16), transparent 60%), linear-gradient(185deg,#0A2540 0%,#0F3559 55%,#123F62 100%);
+    background:radial-gradient(1100px 620px at 82% -10%, rgba(226,59,79,0.20), transparent 60%), radial-gradient(900px 600px at 0% 110%, rgba(30,158,90,0.28), transparent 60%), linear-gradient(185deg,#06192C 0%,#0B2E24 60%,#0F4D3A 100%);
     color:#fff;overflow:hidden;
   }
   .hero .wrap{
@@ -131,7 +132,7 @@
   .hero-eyebrow{display:flex;align-items:center;gap:10px;color:var(--teal-light);font-weight:600;font-size:13.5px;margin-bottom:22px;}
   .hero-eyebrow .dash{width:26px;height:2px;background:var(--teal-light);display:inline-block;border-radius:2px;}
   .hero h1{font-size:clamp(34px,4.6vw,54px);color:#fff;}
-  .hero h1 .accent{color:var(--teal-light);}
+  .hero h1 .accent{color:#FFD166;}
   .hero p.lead{margin-top:22px;font-size:18px;line-height:1.65;color:rgba(255,255,255,0.82);max-width:520px;}
   .hero-ctas{display:flex;gap:16px;margin-top:34px;flex-wrap:wrap;}
   .hero-stats{display:flex;gap:36px;margin-top:52px;flex-wrap:wrap;}
@@ -229,7 +230,7 @@
   }
 
   /* ---------- Calculadora ---------- */
-  .calc{background:linear-gradient(175deg,#0A2540,#0F3559 60%,#123F62);color:#fff;overflow:hidden;}
+  .calc{background:linear-gradient(175deg,#06192C,#0B2E24 60%,#0F4D3A);color:#fff;overflow:hidden;}
   .calc .section-head p{color:rgba(255,255,255,0.72);}
   .calc .section-head h2{color:#fff;}
   .calc-panel{
@@ -258,11 +259,11 @@
   .calc-note{font-size:12.5px;color:rgba(255,255,255,0.5);margin-top:18px;line-height:1.55;}
   .calc-results{display:flex;flex-direction:column;gap:16px;justify-content:center;}
   .result-card{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.14);border-radius:16px;padding:22px 24px;}
-  .result-card.highlight{background:linear-gradient(120deg,#1FA6A3,#17827F);border:none;}
+  .result-card.highlight{background:linear-gradient(120deg,#1E9E5A,#0F6B3C);border:none;}
   .result-card .rlabel{font-size:13px;color:rgba(255,255,255,0.65);}
-  .result-card.highlight .rlabel{color:rgba(6,43,42,0.75);}
+  .result-card.highlight .rlabel{color:rgba(255,255,255,0.85);}
   .result-card .rvalue{font-family:var(--font-display);font-size:32px;margin-top:4px;color:#fff;}
-  .result-card.highlight .rvalue{color:#062B2A;}
+  .result-card.highlight .rvalue{color:#fff;}
   .result-mini{display:flex;gap:14px;}
   .result-mini .result-card{flex:1;padding:16px 18px;}
   .result-mini .rvalue{font-size:20px;}
@@ -361,7 +362,7 @@
   .testi-cap span{font-size:13px;color:#5B7186;}
 
   /* ---------- Contato ---------- */
-  .contact{background:linear-gradient(175deg,#0A2540,#0F3559);color:#fff;}
+  .contact{background:linear-gradient(175deg,#06192C,#0B2E24);color:#fff;}
   .contact .section-head h2{color:#fff;}
   .contact .section-head p{color:rgba(255,255,255,0.72);}
   .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
@@ -380,10 +381,10 @@
   @media (max-width:860px){.contact-grid{grid-template-columns:1fr;}}
 
   .cta-band{
-    margin-top:64px;padding:44px;border-radius:24px;background:linear-gradient(120deg,#1FA6A3,#14807D);
-    display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;color:#062B2A;
+    margin-top:64px;padding:44px;border-radius:24px;background:linear-gradient(120deg,#B5162E,#0F6B3C);
+    display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;color:#fff;
   }
-  .cta-band h3{font-size:24px;color:#062B2A;max-width:480px;}
+  .cta-band h3{font-size:24px;color:#fff;max-width:480px;}
   .cta-band .btn-dark{background:#062B2A;}
 
   /* ---------- Footer ---------- */
@@ -498,9 +499,80 @@
     will-change:transform,opacity;
   }
   h1.letters-show .letter, h2.letters-show .letter{opacity:1;transform:none;}
+
+  /* ================= Clima de Natal + visual moderno ================= */
+  body.intro-on{overflow:hidden;}
+
+  /* Introdução com a logomarca */
+  #intro{
+    position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
+    background:radial-gradient(900px 520px at 50% 40%,#17603F 0%,#0B2E24 45%,#06192C 100%);
+    transition:transform .9s cubic-bezier(.7,0,.2,1), opacity .6s ease;
+  }
+  #intro.done{transform:translateY(-100%);opacity:0;pointer-events:none;}
+  .intro-logo{width:min(440px,78vw);opacity:0;transform:scale(.85);animation:introLogo 1.2s cubic-bezier(.2,.7,.2,1) .2s forwards;}
+  .intro-logo img{width:100%;height:auto;display:block;clip-path:inset(0 100% 0 0);animation:introReveal 1.4s cubic-bezier(.6,0,.2,1) .4s forwards;filter:drop-shadow(0 0 18px rgba(255,209,102,.35));}
+  .intro-msg{font-family:var(--font-display);color:#FFD166;letter-spacing:.32em;text-transform:uppercase;font-size:14px;font-weight:600;opacity:0;animation:fadeUp .8s ease 1.9s forwards;}
+  .intro-skip{position:absolute;bottom:28px;right:24px;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:8px 16px;cursor:pointer;font:inherit;font-size:13px;}
+  .intro-skip:hover{background:rgba(255,255,255,.1);}
+  @keyframes introLogo{to{opacity:1;transform:scale(1);}}
+  @keyframes introReveal{to{clip-path:inset(0 0 0 0);}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:none;}}
+
+  /* Barra de progresso do scroll */
+  #progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:160;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#FFC94A,#E23B4F,#1E9E5A);}
+
+  /* Neve */
+  #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90;}
+
+  /* Luzes de Natal no rodapé do menu */
+  .xmas-lights{position:absolute;left:0;right:0;top:100%;height:14px;pointer-events:none;z-index:101;}
+  .xmas-lights::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:rgba(6,25,44,.85);}
+  .bulb{position:absolute;top:2px;width:9px;height:12px;margin-left:-4.5px;border-radius:0 0 50% 50%;background:currentColor;box-shadow:0 0 8px 2px currentColor;animation:bulbBlink 1.8s ease-in-out infinite;}
+  @keyframes bulbBlink{0%,100%{opacity:1;}50%{opacity:.35;}}
+
+  /* Estrelas e brilhos no hero */
+  .blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.38;pointer-events:none;z-index:0;animation:drift 16s ease-in-out infinite alternate;}
+  .blob.b1{width:440px;height:440px;background:#E23B4F;top:-140px;left:-130px;}
+  .blob.b2{width:400px;height:400px;background:#1E9E5A;bottom:-170px;right:6%;animation-duration:20s;}
+  .blob.b3{width:260px;height:260px;background:#FFC94A;top:30%;left:46%;opacity:.18;animation-duration:24s;}
+  @keyframes drift{from{transform:translate(0,0) scale(1);}to{transform:translate(70px,40px) scale(1.12);}}
+  .hero .wrap{position:relative;z-index:1;}
+  .star{position:absolute;z-index:0;background:#FFF3C4;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);pointer-events:none;animation:twinkle 3.2s ease-in-out infinite;}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6);}50%{opacity:1;transform:scale(1.25);}}
+
+  /* Botões com brilho ao passar o mouse */
+  .btn{position:relative;overflow:hidden;}
+  .btn::before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:left .75s ease;pointer-events:none;}
+  .btn:hover::before{left:130%;}
+
+  /* Cards com efeito ao passar o mouse */
+  .diff-item:hover{background:linear-gradient(180deg,rgba(30,158,90,.07),transparent);}
+  .diff-item .ic,.benefit-row .ic{transition:transform .35s ease;}
+  .diff-item:hover .ic,.benefit-row:hover .ic{transform:scale(1.18) rotate(-6deg);}
+  .benefit-row{transition:background .35s ease, padding-left .35s ease;}
+  .benefit-row:hover{padding-left:10px;background:linear-gradient(90deg,rgba(30,158,90,.06),transparent);}
+  .flow-item{transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;}
+  .flow-item:hover{transform:translateY(-6px);box-shadow:0 24px 44px -22px rgba(15,53,89,.45);border-color:rgba(30,158,90,.45);}
+  .gal-item:hover{box-shadow:0 26px 44px -20px rgba(10,37,64,.6);}
+  .wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(30,158,90,.6);animation:ring 2.2s ease-out infinite;pointer-events:none;}
+  @keyframes ring{from{transform:scale(1);opacity:.8;}to{transform:scale(1.7);opacity:0;}}
+  .xmas-note{color:#FFD166;font-weight:600;}
+
+  @media (prefers-reduced-motion: reduce){
+    .blob,.star,.bulb,.wa-float::after{animation:none !important;}
+  }
 </style>
 </head>
 <body>
+
+<div id="intro" aria-hidden="true">
+  <div class="intro-logo"><img src="assets/img/logo-h-final.png" alt=""></div>
+  <p class="intro-msg">Feliz Natal</p>
+  <button type="button" class="intro-skip" id="introSkip">Pular</button>
+</div>
+<div id="progress"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
 
 <header>
   <div class="nav">
@@ -514,6 +586,7 @@
       <a href="#depoimentos">Depoimentos</a>
       <a href="#contato">Contato</a>
     </nav>
+    <div class="xmas-lights" id="xmasLights" aria-hidden="true"></div>
     <div class="nav-cta">
       <a class="nav-wa" href="https://wa.me/5585999034444?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20energia%20solar." target="_blank" rel="noopener">
         <img src="assets/img/wa-glyph-dark.png" alt="" width="17" height="17">
@@ -536,6 +609,9 @@
 </header>
 
 <section class="hero" id="topo">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
   <div class="grid-texture"></div>
   <div class="circuit-layer" aria-hidden="true">
     <svg viewBox="0 0 1040 380" preserveAspectRatio="none">
@@ -904,6 +980,7 @@
     </div>
     <div class="foot-bottom">
       <span>© <span id="yearNow">2026</span> Renomax Energia Solar. Todos os direitos reservados.</span>
+      <span class="xmas-note">Feliz Natal e um próspero Ano Novo!</span>
       <div class="foot-social">
         <a href="https://instagram.com/renomax.energiasolar" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="1.6"/></svg></a>
         <a href="https://wa.me/5585999034444" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="assets/img/wa-glyph-white.png" alt="" width="17" height="17"></a>
@@ -1187,6 +1264,106 @@ if(yearEl){ yearEl.textContent = new Date().getFullYear(); }
   els.forEach(function(el){ obs.observe(el); });
 })();
 
+</script>
+<script>
+// ---------- Natal: introdução, neve, luzes, estrelas, progresso ----------
+(function(){
+  var intro = document.getElementById('intro');
+  if(!intro) return;
+  var seen = false;
+  try { seen = sessionStorage.getItem('renomaxIntro') === '1'; } catch(e) {}
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce || seen){ intro.remove(); return; }
+  try { sessionStorage.setItem('renomaxIntro', '1'); } catch(e) {}
+  document.body.classList.add('intro-on');
+  var closeIntro = function(){
+    if(intro.classList.contains('done')) return;
+    intro.classList.add('done');
+    document.body.classList.remove('intro-on');
+    setTimeout(function(){ intro.remove(); }, 1000);
+  };
+  document.getElementById('introSkip').addEventListener('click', closeIntro);
+  setTimeout(closeIntro, 3300);
+})();
+
+(function(){
+  var c = document.getElementById('snow');
+  if(!c || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  var ctx = c.getContext('2d'), flakes = [], W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+  function setSize(){
+    W = window.innerWidth; H = window.innerHeight;
+    c.width = W * dpr; c.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function build(){
+    var n = Math.min(120, Math.floor(W * H / 12000));
+    flakes = [];
+    for(var i = 0; i < n; i++){
+      flakes.push({ x: Math.random()*W, y: Math.random()*H, r: Math.random()*2.2 + 0.8,
+        vy: Math.random()*0.6 + 0.3, ph: Math.random()*Math.PI*2, a: Math.random()*0.5 + 0.4 });
+    }
+  }
+  function draw(){
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = '#fff';
+    for(var i = 0; i < flakes.length; i++){
+      var f = flakes[i];
+      f.ph += 0.012; f.y += f.vy; f.x += Math.sin(f.ph) * 0.4;
+      if(f.y > H + 4){ f.y = -4; f.x = Math.random()*W; }
+      ctx.globalAlpha = f.a;
+      ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI*2); ctx.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+  setSize(); build(); draw();
+  window.addEventListener('resize', function(){
+    if(window.innerWidth !== W){ setSize(); build(); }
+    else { H = window.innerHeight; c.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  });
+})();
+
+(function(){
+  var box = document.getElementById('xmasLights');
+  if(!box) return;
+  var colors = ['#FF4D6D','#FFD166','#7BE3A6','#6EC9FF','#FF9F1C'];
+  var n = Math.max(12, Math.round(window.innerWidth / 38));
+  for(var i = 0; i < n; i++){
+    var b = document.createElement('span');
+    b.className = 'bulb';
+    b.style.left = ((i + 0.5) / n * 100) + '%';
+    b.style.color = colors[i % colors.length];
+    b.style.animationDelay = (i % 5) * 0.35 + 's';
+    box.appendChild(b);
+  }
+})();
+
+(function(){
+  var hero = document.getElementById('topo');
+  if(!hero) return;
+  for(var i = 0; i < 16; i++){
+    var s = document.createElement('i');
+    var size = 6 + Math.round(Math.random() * 8);
+    s.className = 'star';
+    s.style.left = (Math.random() * 100) + '%';
+    s.style.top = (Math.random() * 100) + '%';
+    s.style.width = size + 'px';
+    s.style.height = size + 'px';
+    s.style.animationDelay = (Math.random() * 3) + 's';
+    hero.appendChild(s);
+  }
+})();
+
+(function(){
+  var bar = document.getElementById('progress');
+  if(!bar) return;
+  function update(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
+  }
+  window.addEventListener('scroll', update, {passive: true});
+  update();
+})();
 </script>
 </body>
 </html>
